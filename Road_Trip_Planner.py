@@ -22,11 +22,10 @@ print("==== Cost Breakdown: ====")
 
 print(f"Gas: ({gallons_needed:.2f} gallons at ${gas_price:.2f}/gallon) = ${total_gas_cost:.2f}")
 
-print(f"Hotel: {nights_spent} nights at ${hotel_cost_per_night:.2f}/night) = ${total_hotel_cost:.2f}")
+print(f"Hotel: ({nights_spent} nights at ${hotel_cost_per_night:.2f}/night) = ${total_hotel_cost:.2f}")
 
-print(f"Food: {(nights_spent + 1)} days at ${daily_food_cost:.2f}/day) = ${total_food_cost:.2f}")
+print(f"Food: ({nights_spent + 1} days at ${daily_food_cost:.2f}/day) = ${total_food_cost:.2f}")
 
 print("=" * 40)
 
 print(f"Grand total: ${grand_total:.2f}")
-
